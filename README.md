@@ -10,10 +10,8 @@ A Python CLI tool for file integrity verification and RSA digital signatures.
 
 | Name | Student ID |
 |------|------------|
-| Abdisamed Ahmed Mohamud | 230208709 |
-| Suad Abdırahman | 220208783 |
-| Manar Algburi | 220208935 |
-| Fatima Yusuf | 220208865 |
+| Barkhad Mohamed | 210208908 |
+
 
 ---
 
